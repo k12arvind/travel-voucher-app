@@ -1,0 +1,45 @@
+# --- Python / Backend ---
+backend/__pycache__/
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/*.sqlite3
+backend/*.db
+backend/.env
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.env
+
+# --- Node / Frontend ---
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.local
+node_modules/
+dist/
+
+# --- Uploads / runtime data ---
+uploads/
+backend/uploads/
+frontend/uploads/
+
+# --- Database files ---
+*.db
+*.sqlite3
+
+# --- OS / Editor junk ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Alembic ---
+alembic/versions/__pycache__/
